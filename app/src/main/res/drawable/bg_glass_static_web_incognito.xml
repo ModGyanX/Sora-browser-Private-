@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Browsing mode static smoked glass (incognito violet tint), zero live blur. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="32dp"/>
+            <solid android:color="#59A78BFA"/>
+        </shape>
+    </item>
+    <item android:left="1dp" android:top="1dp" android:right="1dp" android:bottom="1dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="31dp"/>
+            <solid android:color="#E6181226"/>
+        </shape>
+    </item>
+    <item android:left="1dp" android:top="1dp" android:right="1dp" android:bottom="1dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="31dp"/>
+            <gradient android:type="linear" android:angle="270"
+                android:startColor="#1AFFFFFF" android:centerColor="#00FFFFFF" android:centerY="0.25"
+                android:endColor="#00FFFFFF"/>
+        </shape>
+    </item>
+</layer-list>

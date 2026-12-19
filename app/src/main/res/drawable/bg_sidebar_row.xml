@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v15 ultra Liquid Glass row: specular rim / smoked frosted base / top gloss -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item><shape android:shape="rectangle"><corners android:radius="18dp"/>
+        <gradient android:type="linear" android:angle="270"
+            android:startColor="#59FFFFFF" android:centerColor="#1AFFFFFF" android:centerY="0.5"
+            android:endColor="#2EFFFFFF"/></shape></item>
+    <item android:left="1dp" android:top="1dp" android:right="1dp" android:bottom="1dp">
+        <shape android:shape="rectangle"><corners android:radius="17dp"/>
+            <gradient android:type="linear" android:angle="270"
+                android:startColor="#66141824" android:endColor="#590B0D14"/></shape></item>
+    <item android:left="1dp" android:top="1dp" android:right="1dp" android:bottom="1dp">
+        <shape android:shape="rectangle"><corners android:radius="17dp"/>
+            <gradient android:type="linear" android:angle="270"
+                android:startColor="#24FFFFFF" android:centerColor="#00FFFFFF" android:centerY="0.3"
+                android:endColor="#00FFFFFF"/></shape></item>
+</layer-list>

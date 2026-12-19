@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Sora" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#070B18</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:colorAccent">#FF2A4B</item>
+    </style>
+    <style name="GlassLabel"><item name="android:textColor">#FFFFFF</item><item name="android:textSize">11sp</item><item name="android:gravity">center</item><item name="android:maxLines">1</item><item name="android:ellipsize">end</item></style>
+    <style name="GlassHeading"><item name="android:textColor">@color/sora_text_primary</item><item name="android:textSize">18sp</item><item name="android:textStyle">bold</item><item name="android:letterSpacing">0.01</item></style>
+    <style name="GlassBody"><item name="android:textColor">@color/sora_text_body</item><item name="android:textSize">14sp</item></style>
+    <style name="GlassMeta"><item name="android:textColor">@color/sora_text_secondary</item><item name="android:textSize">11.5sp</item></style>
+</resources>

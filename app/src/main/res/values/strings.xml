@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_desc">Sora Search — search, voice, lens, incognito</string>
+    <string name="shortcut_incognito">New Incognito Tab</string>
+    <string name="shortcut_ai">Ask Sora AI</string>
+    <string name="shortcut_lens">Sora Lens / QR</string>
+    <string name="shortcut_downloads">Downloads</string>
+</resources>

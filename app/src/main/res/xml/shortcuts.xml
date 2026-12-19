@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="incognito" android:enabled="true"
+        android:icon="@drawable/ic_incognito" android:shortcutShortLabel="@string/shortcut_incognito"
+        android:shortcutLongLabel="@string/shortcut_incognito">
+        <intent android:action="com.sora.browser.SHORTCUT"
+            android:targetPackage="com.sora.browser" android:targetClass="com.sora.browser.MainActivity">
+            <extra android:name="sora_action" android:value="incognito"/>
+        </intent>
+    </shortcut>
+    <shortcut android:shortcutId="ai" android:enabled="true"
+        android:icon="@drawable/ic_sparkle" android:shortcutShortLabel="@string/shortcut_ai"
+        android:shortcutLongLabel="@string/shortcut_ai">
+        <intent android:action="com.sora.browser.SHORTCUT"
+            android:targetPackage="com.sora.browser" android:targetClass="com.sora.browser.MainActivity">
+            <extra android:name="sora_action" android:value="ai"/>
+        </intent>
+    </shortcut>
+    <shortcut android:shortcutId="lens" android:enabled="true"
+        android:icon="@drawable/ic_lens" android:shortcutShortLabel="@string/shortcut_lens"
+        android:shortcutLongLabel="@string/shortcut_lens">
+        <intent android:action="com.sora.browser.SHORTCUT"
+            android:targetPackage="com.sora.browser" android:targetClass="com.sora.browser.MainActivity">
+            <extra android:name="sora_action" android:value="lens"/>
+        </intent>
+    </shortcut>
+    <shortcut android:shortcutId="downloads" android:enabled="true"
+        android:icon="@drawable/ic_download" android:shortcutShortLabel="@string/shortcut_downloads"
+        android:shortcutLongLabel="@string/shortcut_downloads">
+        <intent android:action="com.sora.browser.SHORTCUT"
+            android:targetPackage="com.sora.browser" android:targetClass="com.sora.browser.MainActivity">
+            <extra android:name="sora_action" android:value="downloads"/>
+        </intent>
+    </shortcut>
+</shortcuts>

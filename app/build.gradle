@@ -1,0 +1,36 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.sora.browser'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'com.sora.browser'
+        minSdk 26
+        targetSdk 36
+        versionCode 23
+        versionName '15.0'
+    }
+    signingConfigs {
+        release {
+            storeFile file('../sora.keystore')
+            storePassword 'sora1234'
+            keyAlias 'sora'
+            keyPassword 'sora1234'
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            signingConfig signingConfigs.release
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    lint { checkReleaseBuilds false; abortOnError false }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+dependencies {
+    // BlurView 2.0.5 (JitPack AAR vendored local — offline build ke liye)
+    implementation files('libs/BlurView-version-2.0.5.aar')
+    // ZXing core 3.5.3 (vendored local — offline QR/barcode decode)
+    implementation files('libs/zxing-core-3.5.3.jar')
+}

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/bg_widget_pill" android:gravity="center_vertical"
+    android:orientation="horizontal" android:paddingStart="14dp" android:paddingEnd="8dp">
+    <TextView android:id="@+id/widgetS" android:layout_width="34dp" android:layout_height="34dp"
+        android:gravity="center" android:text="S" android:textColor="#FFD1DA"
+        android:textSize="19sp" android:textStyle="bold"/>
+    <TextView android:id="@+id/widgetSearch" android:layout_width="0dp" android:layout_height="match_parent"
+        android:layout_weight="1" android:gravity="center_vertical" android:paddingStart="8dp"
+        android:singleLine="true" android:text="Search with Sora..." android:textColor="#CCFFFFFF" android:textSize="14sp"/>
+    <ImageView android:id="@+id/widgetVoice" android:layout_width="40dp" android:layout_height="40dp"
+        android:padding="9dp" android:src="@drawable/ic_mic" android:contentDescription="Voice Search"/>
+    <ImageView android:id="@+id/widgetLens" android:layout_width="40dp" android:layout_height="40dp"
+        android:padding="9dp" android:src="@drawable/ic_lens" android:contentDescription="Sora Lens"/>
+    <ImageView android:id="@+id/widgetIncognito" android:layout_width="40dp" android:layout_height="40dp"
+        android:padding="9dp" android:src="@drawable/ic_incognito" android:contentDescription="New Incognito Tab"/>
+</LinearLayout>

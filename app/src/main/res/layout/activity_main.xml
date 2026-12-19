@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:clipChildren="false" android:clipToPadding="false" android:background="#070B18">
+
+    <TextureView android:id="@+id/videoBg" android:layout_width="match_parent" android:layout_height="match_parent"/>
+    <ImageView android:id="@+id/wallpaper" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:scaleType="centerCrop" android:src="@drawable/wallpaper_default" android:contentDescription="Wallpaper"/>
+    <View android:id="@+id/dimOverlay" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#000000" android:alpha="0"/>
+    <View android:id="@+id/vignetteOverlay" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/bg_vignette"/>
+    <com.sora.browser.GlassBackdropView android:id="@+id/glassBackdrop" android:layout_width="match_parent" android:layout_height="match_parent"/>
+
+    <!-- WebView container -->
+    <FrameLayout android:id="@+id/webContainer" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:visibility="gone" android:background="#0B0F1A">
+        <!-- per-tab SoraWebView yahan programmatic add hota hai -->
+        <ProgressBar android:id="@+id/progress" style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent" android:layout_height="3dp" android:max="100" android:progress="0"
+            android:progressTint="#22D3EE" android:progressBackgroundTint="#33000000"/>
+    </FrameLayout>
+
+    <!-- Home content -->
+    <ScrollView android:id="@+id/homeContent" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:fillViewport="true" android:scrollbars="none">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:paddingStart="20dp" android:paddingEnd="20dp">
+
+            <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp">
+                <ImageView android:id="@+id/btnSidebar" android:layout_width="54dp" android:layout_height="54dp"
+                    android:layout_gravity="start" android:background="@drawable/bg_glass_circle"
+                    android:elevation="10dp" android:padding="15dp" android:src="@drawable/ic_sidebar"
+                    android:contentDescription="Sidebar"/>
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_gravity="end" android:gravity="center_vertical" android:orientation="horizontal">
+                    <ImageView android:id="@+id/btnWallpaper" android:layout_width="42dp" android:layout_height="42dp"
+                        android:layout_marginEnd="10dp" android:background="@drawable/bg_glass_circle"
+                        android:elevation="8dp" android:padding="10dp" android:src="@drawable/ic_wallpaper"
+                        android:contentDescription="Wallpaper"/>
+                    <FrameLayout android:id="@+id/btnProfile" android:layout_width="54dp" android:layout_height="54dp"
+                        android:background="@drawable/bg_glass_circle" android:elevation="10dp"
+                        android:contentDescription="Profile"/>
+                </LinearLayout>
+            </FrameLayout>
+
+            <com.sora.browser.SoraLogoTextView android:id="@+id/soraLogo"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="10dp" android:gravity="center" android:text="Sora"
+                android:textColor="#FFFFFF" android:textSize="38sp" android:textStyle="bold"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="2dp" android:gravity="center" android:text="FAST • PRIVATE"
+                android:textColor="#CCFFFFFF" android:textSize="11sp" android:letterSpacing="0.28"/>
+
+            <LinearLayout android:id="@+id/shortcutDock" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="26dp" android:background="@drawable/bg_glass_dock"
+                android:orientation="horizontal" android:padding="14dp"/>
+            <LinearLayout android:id="@+id/customDock" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="12dp" android:background="@drawable/bg_glass_dock"
+                android:orientation="horizontal" android:padding="14dp" android:visibility="gone"/>
+
+            <LinearLayout android:id="@+id/privacyPill" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal" android:layout_marginTop="14dp"
+                android:background="@drawable/bg_privacy_pill" android:gravity="center_vertical"
+                android:orientation="horizontal" android:paddingStart="14dp" android:paddingEnd="14dp"
+                android:paddingTop="8dp" android:paddingBottom="8dp">
+                <ImageView android:layout_width="16dp" android:layout_height="16dp"
+                    android:src="@drawable/ic_shield" android:tint="#22C55E" android:contentDescription="Shield"/>
+                <TextView android:id="@+id/privacyText" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginStart="7dp" android:text="Ad Blocker Active • 0 Blocked • 0.0 MB Saved"
+                    android:textColor="#F2FFFFFF" android:textSize="11.5sp"/>
+            </LinearLayout>
+
+            <View android:layout_width="match_parent" android:layout_height="210dp"/>
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Bottom zone -->
+    <LinearLayout android:id="@+id/bottomZone" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_gravity="bottom" android:orientation="vertical" android:clipChildren="false" android:clipToPadding="false"
+        android:paddingStart="16dp" android:paddingEnd="16dp" android:paddingBottom="12dp">
+
+        <LinearLayout android:id="@+id/pillsRow" android:layout_width="match_parent" android:layout_height="46dp" android:orientation="horizontal">
+            <LinearLayout android:id="@+id/btnAi" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+                android:background="@drawable/bg_pill_ai" android:gravity="center" android:orientation="horizontal">
+                <ImageView android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/ic_sparkle" android:tint="#A5F3FC" android:translationZ="2dp" android:contentDescription="AI"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="7dp"
+                    android:text="AI Mode" android:textColor="#FFFFFF" android:translationZ="2dp" android:textSize="13.5sp" android:textStyle="bold"/>
+            </LinearLayout>
+            <View android:layout_width="12dp" android:layout_height="match_parent"/>
+            <LinearLayout android:id="@+id/btnIncognito" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+                android:background="@drawable/bg_pill_incognito" android:gravity="center" android:orientation="horizontal">
+                <ImageView android:layout_width="19dp" android:layout_height="19dp" android:src="@drawable/ic_incognito" android:tint="#FFFFFF" android:translationZ="2dp" android:contentDescription="Incognito"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="7dp"
+                    android:text="Incognito" android:textColor="#FFFFFF" android:translationZ="2dp" android:textSize="13.5sp" android:textStyle="bold"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <FrameLayout android:id="@+id/searchBarWrap" android:layout_width="match_parent" android:layout_height="54dp"
+            android:layout_marginTop="12dp" android:clipChildren="false" android:clipToPadding="false">
+            <eightbitlab.com.blurview.BlurView android:id="@+id/searchBlur"
+                android:layout_width="match_parent" android:layout_height="match_parent"/>
+        <LinearLayout android:id="@+id/searchBar" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:background="@drawable/bg_search_bar"
+            android:gravity="center_vertical" android:orientation="horizontal"
+            android:paddingStart="8dp" android:paddingEnd="8dp">
+            <ImageView android:id="@+id/btnShield" android:layout_width="38dp" android:layout_height="38dp"
+                android:padding="8dp" android:src="@drawable/ic_shield" android:tint="#22C55E" android:contentDescription="Ad block status"/>
+            <EditText android:id="@+id/addressInput" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+                android:background="@null" android:hint="Search or type URL" android:imeOptions="actionSearch"
+                android:inputType="textUri" android:singleLine="true" android:textColor="#FFFFFF"
+                android:textColorHint="#B3FFFFFF" android:textSize="15sp"/>
+            <ImageView android:id="@+id/btnMic" android:layout_width="36dp" android:layout_height="38dp" android:padding="8dp" android:src="@drawable/ic_mic" android:contentDescription="Voice search"/>
+            <ImageView android:id="@+id/btnLens" android:layout_width="36dp" android:layout_height="38dp" android:padding="8dp" android:src="@drawable/ic_lens" android:contentDescription="Lens"/>
+            <ImageView android:id="@+id/btnSearch" android:layout_width="36dp" android:layout_height="38dp" android:padding="8dp" android:src="@drawable/ic_search" android:tint="#67E8F9" android:contentDescription="Search"/>
+        </LinearLayout>
+        </FrameLayout>
+
+        <FrameLayout android:id="@+id/bottomNavWrap" android:layout_width="match_parent" android:layout_height="56dp"
+            android:layout_marginTop="12dp" android:clipChildren="false" android:clipToPadding="false">
+            <eightbitlab.com.blurview.BlurView android:id="@+id/navBlur"
+                android:layout_width="match_parent" android:layout_height="match_parent"/>
+        <LinearLayout android:id="@+id/bottomNav" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:background="@drawable/bg_bottom_nav" android:gravity="center_vertical" android:orientation="horizontal">
+            <ImageView android:id="@+id/btnBack" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:padding="16dp" android:src="@drawable/ic_back" android:contentDescription="Back"/>
+            <ImageView android:id="@+id/btnForward" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:padding="16dp" android:src="@drawable/ic_forward" android:contentDescription="Forward"/>
+            <ImageView android:id="@+id/btnHome" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:padding="15dp" android:src="@drawable/ic_home" android:contentDescription="Home"/>
+            <FrameLayout android:id="@+id/btnTabs" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+                <TextView android:id="@+id/tabCount" android:layout_width="26dp" android:layout_height="26dp" android:layout_gravity="center"
+                    android:background="@drawable/bg_tab_counter" android:gravity="center" android:text="1"
+                    android:textColor="#FFFFFF" android:textSize="12sp" android:textStyle="bold"/>
+            </FrameLayout>
+            <ImageView android:id="@+id/btnMenu" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:padding="16dp" android:src="@drawable/ic_more" android:contentDescription="Menu"/>
+        </LinearLayout>
+        </FrameLayout>
+    </LinearLayout>
+
+    <!-- Tab switcher overlay -->
+    <LinearLayout android:id="@+id/tabOverlay" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:background="#D90B0F1A" android:orientation="vertical" android:padding="20dp" android:visibility="gone">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:text="Tabs" android:textColor="#FFFFFF" android:textSize="24sp" android:textStyle="bold"/>
+            <ImageView android:id="@+id/btnFireWipe" android:layout_width="40dp" android:layout_height="40dp"
+                android:background="@drawable/bg_glass_circle" android:padding="10dp"
+                android:src="@drawable/ic_fire" android:contentDescription="Fire Wipe"/>
+            <TextView android:id="@+id/btnCloseAll" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:background="@drawable/bg_button_ghost" android:paddingStart="14dp" android:paddingEnd="14dp"
+                android:paddingTop="8dp" android:paddingBottom="8dp" android:text="Close All" android:textColor="#FCA5A5" android:textSize="13sp"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:orientation="horizontal">
+            <TextView android:id="@+id/btnNewTab" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1"
+                android:background="@drawable/bg_button_ghost" android:gravity="center" android:text="+ New Tab"
+                android:textColor="#FFFFFF" android:textSize="14sp" android:textStyle="bold"/>
+            <View android:layout_width="12dp" android:layout_height="match_parent"/>
+            <TextView android:id="@+id/btnTabIncognito" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1"
+                android:background="@drawable/bg_pill_incognito" android:gravity="center" android:text="Incognito: Off"
+                android:textColor="#FFFFFF" android:textSize="14sp" android:textStyle="bold"/>
+        </LinearLayout>
+        <HorizontalScrollView android:id="@+id/pinnedScroll" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:scrollbars="none" android:fadingEdge="horizontal" android:visibility="gone">
+            <LinearLayout android:id="@+id/pinnedDock" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:orientation="horizontal"/>
+        </HorizontalScrollView>
+        <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="14dp" android:scrollbars="none" android:fadingEdge="horizontal">
+            <LinearLayout android:id="@+id/tabGroupBar" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:orientation="horizontal"/>
+        </HorizontalScrollView>
+        <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="12dp" android:scrollbars="none">
+            <GridLayout android:id="@+id/tabGrid" android:layout_width="match_parent" android:layout_height="wrap_content" android:columnCount="2"/>
+        </ScrollView>
+        <TextView android:id="@+id/btnArchived" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal" android:layout_marginTop="10dp"
+            android:background="@drawable/bg_glass_pill_button" android:gravity="center"
+            android:paddingStart="16dp" android:paddingEnd="16dp" android:paddingTop="8dp" android:paddingBottom="8dp"
+            android:text="Archived (0)" android:textColor="#E6FFFFFF" android:textSize="12.5sp" android:textStyle="bold"
+            android:visibility="gone"/>
+        <TextView android:id="@+id/btnCloseTabs" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="12dp"
+            android:background="@drawable/bg_glass_pill_button" android:elevation="10dp" android:gravity="center" android:text="Done"
+            android:textColor="#FFFFFF" android:textSize="15sp" android:textStyle="bold"/>
+    </LinearLayout>
+</FrameLayout>

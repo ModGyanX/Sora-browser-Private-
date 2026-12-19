@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content"
+ android:background="@drawable/bg_sheet" android:orientation="vertical" android:padding="22dp">
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Add Shortcut" android:textColor="#FFFFFF" android:textSize="20sp" android:textStyle="bold"/>
+ <EditText android:id="@+id/inputTitle" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="16dp"
+  android:background="@drawable/bg_input" android:hint="Title" android:padding="14dp" android:singleLine="true" android:textColor="#FFFFFF" android:textColorHint="#99FFFFFF"/>
+ <EditText android:id="@+id/inputUrl" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="12dp"
+  android:background="@drawable/bg_input" android:hint="URL (example.com)" android:inputType="textUri" android:padding="14dp" android:singleLine="true" android:textColor="#FFFFFF" android:textColorHint="#99FFFFFF"/>
+ <LinearLayout android:layout_width="match_parent" android:layout_height="50dp" android:layout_marginTop="18dp" android:orientation="horizontal">
+  <TextView android:id="@+id/btnCancel" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/bg_button_ghost" android:gravity="center" android:text="Cancel" android:textColor="#FFFFFF"/>
+  <View android:layout_width="12dp" android:layout_height="match_parent"/>
+  <TextView android:id="@+id/btnAdd" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/bg_button_primary" android:gravity="center" android:text="Add" android:textColor="#06202B" android:textStyle="bold"/>
+ </LinearLayout>
+</LinearLayout>

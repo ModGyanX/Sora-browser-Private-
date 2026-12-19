@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gallery-icon smooth live-glow glass: low-opacity smoked fill, luminous rim, top gloss.
+     Crimson embers bleed through; backdrop snapshot is box-blurred (no pixelation). -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="20dp"/>
+            <gradient android:type="linear" android:angle="270"
+                android:startColor="#75FFFFFF" android:centerColor="#40FFFFFF" android:centerY="0.5"
+                android:endColor="#26FFFFFF"/>
+        </shape>
+    </item>
+    <item android:left="1.2dp" android:top="1.2dp" android:right="1.2dp" android:bottom="1.2dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="19dp"/>
+            <gradient android:type="linear" android:angle="270"
+                android:startColor="#5912141C" android:endColor="#4D0E1016"/>
+        </shape>
+    </item>
+    <item android:left="1.2dp" android:top="1.2dp" android:right="1.2dp" android:bottom="1.2dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="19dp"/>
+            <gradient android:type="linear" android:angle="270"
+                android:startColor="#26FFFFFF" android:centerColor="#00FFFFFF" android:centerY="0.25"
+                android:endColor="#00FFFFFF"/>
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="sora_radius_sheet">32dp</dimen>
+    <dimen name="sora_radius_dock">28dp</dimen>
+    <dimen name="sora_radius_card">20dp</dimen>
+    <dimen name="sora_radius_chip">999dp</dimen>
+    <dimen name="sora_touch_min">48dp</dimen>
+    <dimen name="sora_icon_size">24dp</dimen>
+    <dimen name="sora_icon_optical">21dp</dimen>
+    <dimen name="sora_rim_width">1dp</dimen>
+</resources>

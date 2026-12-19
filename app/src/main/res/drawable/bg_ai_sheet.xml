@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Deep smoked obsidian glass, 32dp top corners, razor-thin top hairline
+     fading at the sides. Zero thick rainbow border. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:topLeftRadius="32dp" android:topRightRadius="32dp"
+                android:bottomLeftRadius="0dp" android:bottomRightRadius="0dp"/>
+            <solid android:color="#EB0B0D14"/>
+        </shape>
+    </item>
+    <item android:gravity="top" android:height="1dp" android:left="24dp" android:right="24dp">
+        <shape android:shape="rectangle">
+            <gradient android:angle="0"
+                android:startColor="#00FFFFFF" android:centerColor="#3DFFFFFF"
+                android:endColor="#00FFFFFF"/>
+        </shape>
+    </item>
+</layer-list>

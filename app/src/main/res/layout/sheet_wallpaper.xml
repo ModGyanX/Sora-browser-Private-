@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content"
+ android:background="@drawable/bg_sheet" android:orientation="vertical" android:padding="22dp">
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Wallpaper" android:textColor="#FFFFFF" android:textSize="20sp" android:textStyle="bold"/>
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Apni photo lagao, blur aur dim adjust karo" android:textColor="#B3FFFFFF" android:textSize="13sp"/>
+ <TextView android:id="@+id/btnPickWallpaper" android:layout_width="match_parent" android:layout_height="50dp" android:layout_marginTop="16dp"
+  android:background="@drawable/bg_button_primary" android:gravity="center" android:text="Gallery se photo chuno" android:textColor="#06202B" android:textSize="14sp" android:textStyle="bold"/>
+ <TextView android:id="@+id/btnResetWallpaper" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="10dp"
+  android:background="@drawable/bg_button_ghost" android:gravity="center" android:text="Default wallpaper" android:textColor="#FFFFFF" android:textSize="14sp"/>
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:text="Blur" android:textColor="#FFFFFF" android:textSize="14sp" android:textStyle="bold"/>
+ <SeekBar android:id="@+id/seekBlur" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="25"/>
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Dim" android:textColor="#FFFFFF" android:textSize="14sp" android:textStyle="bold"/>
+ <SeekBar android:id="@+id/seekDim" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="80"/>
+</LinearLayout>

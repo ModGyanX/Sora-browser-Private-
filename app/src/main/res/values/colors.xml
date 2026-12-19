@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sora_surface_overlay">#E60B0E17</color>
+    <color name="sora_surface_home">#5912141C</color>
+    <color name="sora_rim_top">#59FFFFFF</color>
+    <color name="sora_rim_mid">#1AFFFFFF</color>
+    <color name="sora_rim_bottom">#2EFFFFFF</color>
+    <color name="sora_text_primary">#FFFFFF</color>
+    <color name="sora_text_body">#E6FFFFFF</color>
+    <color name="sora_text_secondary">#99FFFFFF</color>
+    <color name="sora_accent">#FF2A4B</color>
+    <color name="sora_accent_cyan">#22D3EE</color>
+</resources>
